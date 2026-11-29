@@ -90,9 +90,11 @@ httpd.serve_forever()
 ~~~
 # OUTPUT:
 
-simple_web_server/Screenshot (27).png
+<img width="1920" height="1080" alt="Screenshot (27)" src="https://github.com/user-attachments/assets/a55d6fe8-1674-4094-8556-58e0215b8023" />
 
-simple_web_server/Screenshot (28).png
+
+<img width="1920" height="1080" alt="Screenshot (28)" src="https://github.com/user-attachments/assets/8f2d7d94-1c39-45b7-9489-0b948490af78" />
+
 
 # RESULT:
 The program for implementing simple webserver is executed successfully.
