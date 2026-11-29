@@ -2,7 +2,7 @@
 
 # Date: 13/11/2026
 # AIM:
-To develop a simple webserver to serve html pages and display the configuration details of laptop.
+To develop a simple webserver to serve html pages and display the configuration details of laptop. 
 
 # DESIGN STEPS:
 ## Step 1:
@@ -90,9 +90,9 @@ httpd.serve_forever()
 ~~~
 # OUTPUT:
 
-<img width="1920" height="1080" alt="Screenshot (27)" src="https://github.com/user-attachments/assets/ab6a3c2b-be79-4cad-bf9d-9b449bfeadf5" />
+simple_web_server/Screenshot (27).png
 
-<img width="1920" height="1080" alt="Screenshot (28)" src="https://github.com/user-attachments/assets/e82f31fd-ef16-4a8b-9860-85da2f0c591b" />
+simple_web_server/Screenshot (28).png
 
 # RESULT:
 The program for implementing simple webserver is executed successfully.
